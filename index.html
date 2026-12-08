@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c2c">
+  <meta name="description" content="Paul Amakundi Michael is an operations and IT support professional in Abuja, Nigeria, with experience in utility operations, technical support and documentation.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Paul Amakundi Michael — Operations &amp; IT Support">
+  <meta property="og:description" content="Meet Paul Amakundi Michael, an operations and IT support professional based in Abuja, Nigeria.">
+  <title>Paul Amakundi Michael | Operations &amp; IT Support</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --page: #101c2c;
+      --surface: #17263a;
+      --surface-soft: #1d3047;
+      --text: #f4f6f1;
+      --muted: #a7b5c5;
+      --accent: #c2e6a3;
+      --line: rgba(224, 237, 247, .13);
+      --shadow: 0 24px 70px rgba(0, 0, 0, .22);
+      --content: 1120px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--text);
+      font: 16px/1.7 "Segoe UI", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 4px;
+    }
+    .wrap { width: min(var(--content), calc(100% - 48px)); margin-inline: auto; }
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      margin: 0 0 16px;
+      color: var(--accent);
+      font-size: .76rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { width: 25px; height: 1px; background: currentColor; content: ""; }
+    .section { padding-block: 96px; }
+    .section-heading { max-width: 650px; margin-bottom: 38px; }
+    .section-heading h2 {
+      margin: 0;
+      font-size: clamp(2rem, 4vw, 3rem);
+      letter-spacing: -.045em;
+      line-height: 1.15;
+    }
+    .section-heading > p:last-child { margin: 16px 0 0; color: var(--muted); }
+
+    .site-header {
+      position: sticky;
+      z-index: 10;
+      top: 0;
+      border-bottom: 1px solid var(--line);
+      background: rgba(16, 28, 44, .92);
+      backdrop-filter: blur(16px);
+    }
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 11px; font-weight: 700; }
+    .brand-mark {
+      display: grid;
+      width: 38px;
+      aspect-ratio: 1;
+      place-items: center;
+      border: 1px solid rgba(194, 230, 163, .5);
+      border-radius: 12px;
+      color: var(--accent);
+      font-size: .83rem;
+      letter-spacing: .04em;
+    }
+    .nav-links { display: flex; align-items: center; gap: 28px; }
+    .nav-links a { color: var(--muted); font-size: .9rem; transition: color .2s ease; }
+    .nav-links a:hover { color: var(--text); }
+    .nav-links .nav-cta { color: var(--accent); font-weight: 650; }
+
+    .hero {
+      position: relative;
+      display: grid;
+      min-height: min(760px, calc(100svh - 76px));
+      align-items: center;
+      overflow: hidden;
+      padding-block: 100px;
+    }
+    .hero::after {
+      position: absolute;
+      z-index: -1;
+      top: 50%;
+      right: -9rem;
+      width: min(52vw, 620px);
+      aspect-ratio: 1;
+      transform: translateY(-50%);
+      border: 1px solid rgba(194, 230, 163, .12);
+      border-radius: 50%;
+      box-shadow: 0 0 0 54px rgba(194, 230, 163, .025), 0 0 0 108px rgba(194, 230, 163, .02);
+      content: "";
+      pointer-events: none;
+    }
+    .hero-copy { max-width: 760px; }
+    .availability {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin: 0 0 23px;
+      padding: 6px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: .8rem;
+    }
+    .availability::before {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 13px rgba(194, 230, 163, .6);
+      content: "";
+    }
+    .hero h1 {
+      max-width: 850px;
+      margin: 0;
+      font-size: clamp(3rem, 8.5vw, 6.8rem);
+      font-weight: 650;
+      letter-spacing: -.075em;
+      line-height: .99;
+    }
+    .hero h1 span { color: var(--accent); }
+    .hero-description {
+      max-width: 620px;
+      margin: 28px 0 32px;
+      color: var(--muted);
+      font-size: clamp(1.02rem, 2vw, 1.2rem);
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .button {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 11px 18px;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #17251a;
+      font-size: .9rem;
+      font-weight: 700;
+      transition: transform .2s ease, background .2s ease;
+    }
+    .button:hover { transform: translateY(-2px); background: #d3efba; }
+    .button.secondary { border-color: var(--line); background: transparent; color: var(--text); }
+    .button.secondary:hover { border-color: rgba(194, 230, 163, .65); background: var(--surface); }
+    .button svg { width: 17px; height: 17px; }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 30px;
+      margin-top: 54px;
+      color: var(--muted);
+      font-size: .88rem;
+    }
+    .hero-meta span { display: inline-flex; align-items: center; gap: 9px; }
+    .hero-meta svg { width: 17px; height: 17px; color: var(--accent); }
+
+    .about-section { border-block: 1px solid var(--line); background: #132136; }
+    .about-grid { display: grid; grid-template-columns: .75fr 1.25fr; gap: 70px; align-items: start; }
+    .about-grid .section-heading { margin: 0; }
+    .about-copy p { margin: 0 0 17px; color: var(--muted); }
+    .about-copy p:last-child { margin-bottom: 0; }
+    .about-copy strong { color: var(--text); font-weight: 600; }
+
+    .card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card {
+      min-height: 230px;
+      padding: 25px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: linear-gradient(145deg, rgba(29, 48, 71, .76), rgba(23, 38, 58, .72));
+      transition: border-color .2s ease, transform .2s ease;
+    }
+    .card:hover { transform: translateY(-4px); border-color: rgba(194, 230, 163, .42); }
+    .card-icon {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      margin-bottom: 24px;
+      place-items: center;
+      border: 1px solid rgba(194, 230, 163, .23);
+      border-radius: 10px;
+      color: var(--accent);
+      font-size: 1.2rem;
+    }
+    .card h3 { margin: 0 0 9px; font-size: 1.08rem; letter-spacing: -.015em; }
+    .card p { margin: 0; color: var(--muted); font-size: .91rem; }
+
+    .experience-section { border-block: 1px solid var(--line); background: #132136; }
+    .timeline { display: grid; gap: 0; max-width: 850px; }
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 24px;
+      padding: 25px 0;
+      border-top: 1px solid var(--line);
+    }
+    .timeline-item:last-child { border-bottom: 1px solid var(--line); }
+    .timeline-date { color: var(--accent); font-size: .83rem; font-weight: 650; }
+    .timeline-content h3 { margin: 0; font-size: 1.07rem; }
+    .timeline-content .organization { display: block; margin-top: 3px; color: var(--muted); font-size: .89rem; }
+    .timeline-content p { max-width: 600px; margin: 10px 0 0; color: var(--muted); font-size: .92rem; }
+    .timeline-item.education .timeline-date { color: var(--muted); }
+
+    .skills-layout { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .skill-group { padding: 22px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+    .skill-group h3 { margin: 0 0 15px; font-size: .97rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tags span {
+      padding: 5px 10px;
+      border: 1px solid rgba(194, 230, 163, .16);
+      border-radius: 999px;
+      background: rgba(194, 230, 163, .055);
+      color: #d3dfd1;
+      font-size: .79rem;
+    }
+
+    .contact-section { padding-top: 30px; }
+    .contact-panel {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+      padding: clamp(27px, 5vw, 54px);
+      border: 1px solid rgba(194, 230, 163, .2);
+      border-radius: 16px;
+      background: radial-gradient(ellipse at 100% 0, rgba(194, 230, 163, .1), transparent 50%), var(--surface);
+    }
+    .contact-panel h2 { margin: 0; font-size: clamp(1.8rem, 4vw, 2.8rem); letter-spacing: -.045em; line-height: 1.15; }
+    .contact-panel p:last-child { margin: 13px 0 0; color: var(--muted); }
+    .contact-details { display: grid; flex: 0 0 auto; gap: 9px; }
+    .contact-details a { color: var(--accent); font-size: .91rem; }
+    .contact-details a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+    .site-footer { padding-block: 25px; border-top: 1px solid var(--line); color: var(--muted); font-size: .82rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 15px; }
+
+    @media (max-width: 760px) {
+      .section { padding-block: 72px; }
+      .nav { min-height: 68px; }
+      .nav-links { gap: 16px; }
+      .nav-links a { font-size: .82rem; }
+      .hero { min-height: 670px; min-height: min(740px, calc(100svh - 68px)); padding-block: 76px; }
+      .hero::after { top: 18%; right: -35%; width: 75vw; transform: none; }
+      .about-grid { grid-template-columns: 1fr; gap: 25px; }
+      .card-grid { grid-template-columns: repeat(2, 1fr); }
+      .contact-panel { align-items: flex-start; flex-direction: column; }
+    }
+    @media (max-width: 520px) {
+      .wrap { width: min(var(--content), calc(100% - 36px)); }
+      .nav { align-items: flex-start; flex-direction: column; gap: 5px; padding-block: 12px; }
+      .nav-links { width: 100%; gap: 0; justify-content: space-between; overflow-x: auto; padding-block: 5px; }
+      .nav-links a { white-space: nowrap; font-size: .78rem; }
+      .hero { min-height: 620px; min-height: min(700px, calc(100svh - 92px)); }
+      .hero h1 { font-size: clamp(2.8rem, 14vw, 4.5rem); }
+      .hero-meta { gap: 10px 18px; margin-top: 40px; }
+      .card-grid, .skills-layout { grid-template-columns: 1fr; }
+      .card { min-height: 0; }
+      .timeline-item { grid-template-columns: 1fr; gap: 5px; padding-block: 21px; }
+      .footer-inner { flex-direction: column; gap: 3px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Paul Amakundi Michael, home">
+        <span class="brand-mark" aria-hidden="true">PM</span>
+        <span>Paul A. Michael</span>
+      </a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a class="nav-cta" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <p class="availability">Abuja, Nigeria · Open to opportunities</p>
+        <p class="eyebrow">Operations · IT support · Coordination</p>
+        <h1>Reliable operations.<br><span>Practical technology.</span></h1>
+        <p class="hero-description">
+          I’m Paul Amakundi Michael, an operations and IT support professional who brings
+          calm coordination, clear documentation and a hands-on approach to every team.
+        </p>
+        <div class="actions">
+          <a class="button" href="#experience">
+            Explore my experience
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a class="button secondary" href="Paul%20Amakundi%20Michael%20CV%20(1).pdf" target="_blank" rel="noopener">
+            View my CV <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div class="hero-meta" aria-label="Professional highlights">
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.2"/></svg>
+            Based in Abuja, Nigeria
+          </span>
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3 4.5 6v5.3c0 4.5 3.2 7.8 7.5 9.7 4.3-1.9 7.5-5.2 7.5-9.7V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg>
+            Utility operations experience
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-grid wrap">
+        <div class="section-heading">
+          <p class="eyebrow">A little about me</p>
+          <h2>People, process and technology.</h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            I’m a <strong>B.Sc. Electrical Education graduate</strong> from Modibbo Adama
+            University, Yola, with experience spanning electricity distribution operations,
+            IT support and teaching.
+          </p>
+          <p>
+            My work has taught me the importance of dependable communication, careful
+            record-keeping and a steady approach when priorities change. I enjoy helping
+            teams stay organized while making technology easier to use.
+          </p>
+          <p>
+            I’m based in Abuja, Nigeria and open to opportunities in operations coordination,
+            IT support and related roles.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="expertise">
+      <div class="section-heading">
+        <p class="eyebrow">What I bring</p>
+        <h2>Practical strengths that support the bigger picture.</h2>
+        <p>Adaptable, service-minded support for the day-to-day work that keeps teams moving.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">01</div>
+          <h3>Operational coordination</h3>
+          <p>Experience supporting electricity distribution operations, coordinating information and maintaining a clear view of priorities.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">02</div>
+          <h3>IT &amp; user support</h3>
+          <p>Hands-on troubleshooting and practical support across computers, software, basic networking and everyday technology needs.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">03</div>
+          <h3>Documentation &amp; communication</h3>
+          <p>Organized digital records, clear written communication and a thoughtful approach to sharing accurate information.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section experience-section" id="experience">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Career &amp; education</p>
+          <h2>Experience built on service and responsibility.</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date">2023 – 2024</div>
+            <div class="timeline-content">
+              <h3>Distribution System Operator / Control Room Operator</h3>
+              <span class="organization">Yola Electricity Distribution Company (YEDC)</span>
+              <p>Supported distribution and control-room operations in a service-critical utility environment.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">2019</div>
+            <div class="timeline-content">
+              <h3>IT Support</h3>
+              <span class="organization">Various clients and organisations</span>
+              <p>Provided practical IT support, helping users with common systems and technology needs.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">Experience</div>
+            <div class="timeline-content">
+              <h3>Primary School Teacher · Primary 3</h3>
+              <span class="organization">Triumph Academy</span>
+              <p>Supported primary-level teaching, communication and a structured classroom environment.</p>
+            </div>
+          </article>
+          <article class="timeline-item education">
+            <div class="timeline-date">Education</div>
+            <div class="timeline-content">
+              <h3>B.Sc. Electrical Education</h3>
+              <span class="organization">Modibbo Adama University, Yola</span>
+            </div>
+          </article>
+          <article class="timeline-item education">
+            <div class="timeline-date">Professional development</div>
+            <div class="timeline-content">
+              <h3>Cybersecurity &amp; Ethical Hacking</h3>
+              <span class="organization">Nigerian Army Cyber Warfare School · Ongoing</span>
+            </div>
+          </article>
+          <article class="timeline-item education">
+            <div class="timeline-date">Professional development</div>
+            <div class="timeline-content">
+              <h3>IBM SkillsBuild · Exploring Data</h3>
+              <span class="organization">Coursework</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">Tools &amp; skills</p>
+        <h2>A flexible, growing toolkit.</h2>
+        <p>Tools and technologies drawn from my experience and ongoing learning.</p>
+      </div>
+      <div class="skills-layout">
+        <div class="skill-group">
+          <h3>Office &amp; documentation</h3>
+          <div class="tags"><span>Microsoft Word</span><span>Microsoft Excel</span><span>PowerPoint</span><span>CorelDRAW</span></div>
+        </div>
+        <div class="skill-group">
+          <h3>Cloud &amp; digital tools</h3>
+          <div class="tags"><span>Firebase Firestore</span><span>Firebase Authentication</span><span>Cloudinary</span><span>Termux</span></div>
+        </div>
+        <div class="skill-group">
+          <h3>Systems &amp; networking</h3>
+          <div class="tags"><span>Windows</span><span>Linux</span><span>Networking</span><span>Ethernet</span><span>MS-DOS</span></div>
+        </div>
+        <div class="skill-group">
+          <h3>Technical development</h3>
+          <div class="tags"><span>Python · learning</span><span>Workflow scripts</span><span>Web-platform tools</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section wrap" id="contact">
+      <div class="contact-panel">
+        <div>
+          <p class="eyebrow">Let’s connect</p>
+          <h2>Have a role or project in mind?</h2>
+          <p>I’d be glad to hear from you and talk about how I can contribute.</p>
+        </div>
+        <div class="contact-details">
+          <a href="mailto:Michaelpaul199@gmail.com">Michaelpaul199@gmail.com</a>
+          <a href="tel:+2347061695800">+234 706 169 5800</a>
+          <a href="tel:+2347079106051">+234 707 910 6051</a>
+          <span class="contact-location">FCT, Abuja, Nigeria</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner wrap">
+      <span>© <span id="year"></span> Paul Amakundi Michael</span>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
